@@ -1,7 +1,5 @@
 <img src="./meme-git.gif" alt="Office meme" width="300" />
 
-<br>
-
 <h3><samp>🫰🏼 hello</samp></h3>
 
 <p>
