@@ -10,7 +10,7 @@
 
 <p>
   <samp>
-    frontend-focused developer into modern web development, <br>
+    frontend-focused developer who ❤️ modern web development, <br>
     animation, and polished user experiences. working with <br>
     astro, react, next.js, html, css and AI-assisted workflows.
   </samp>
@@ -18,7 +18,7 @@
 
 <p>
   <samp>
-    currently studying frontend development @ <b>lexicon</b>
+    currently studying frontend development @ [Lexicon](https://lexicongruppen.se/)
   </samp>
 </p>
 
