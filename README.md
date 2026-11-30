@@ -36,6 +36,8 @@
 
 <h3><samp>creative stack</samp></h3>
 
-![Ableton Live](https://img.shields.io/badge/Ableton_Live-403B35?style=flat&logo=abletonlive&logoColor=E8E0D5)
 ![PhotoCraft](https://img.shields.io/badge/PhotoCraft-403B35?style=flat)
-![VectorCraft](https://img.shields.io/badge/VectorCraft-403B35?style=flat)
+![VectorCraft](https://img.shields.io/badge/VectorCraft-403B35?style=flat) 
+![Krita](https://img.shields.io/badge/Krita-403B35?style=flat&logo=krita&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-403B35?style=flat&logo=blender&logoColor=white)
+![Ableton Live](https://img.shields.io/badge/Ableton%20Live-403B35?style=flat)
