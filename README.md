@@ -18,7 +18,7 @@
 
 <p>
   <samp>
-    currently studying frontend development @ <a href="https://lexicongruppen.se/">Lexicon</a>
+    currently studying frontend development at <a href="https://lexicongruppen.se/">Lexicon</a>
   </samp>
 </p>
 
