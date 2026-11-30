@@ -18,7 +18,8 @@
 
 <p>
   <samp>
-    currently studying frontend development at <a href="https://lexicongruppen.se/">Lexicon</a>
+    currently studying frontend development at <a href="https://lexicongruppen.se/" target="_blank">Lexicon</a>.<br>
+    also available as <a href="https://dev-null.sh/@klvsv" target="_blank">@klvsv</a> at <b>/</b>dev<b>/</b>null.
   </samp>
 </p>
 
