@@ -1,10 +1,4 @@
-<h1><img
-    src="https://github.com/klvsv.png?size=80"
-    width="32"
-    height="32"
-    alt=""
-  />
-  <br><samp>hello, you can call me klvsv</samp></h1>
+<img src="https://github.com/klvsv/klvsv/blob/main/meme.gif" alt="">
 <p>
   <samp><strong>i build web things.</strong></samp>
 </p>
