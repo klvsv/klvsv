@@ -1,17 +1,18 @@
-<img src="./meme-git.gif" alt="Office meme" width="300" />
-
-<h2><samp>hello🫰🏼</samp></h2>
-
+<h1><img
+    src="https://github.com/klvsv.png?size=80"
+    width="32"
+    height="32"
+    alt=""
+  />
+  <br><samp>hello, you can call me klvsv</samp></h1>
 <p>
-  <samp>
-    i am <strong>klvsv</strong> and i build web things.
-  </samp>
+  <samp><strong>i build web things.</strong></samp>
 </p>
 
 <p>
   <samp>
     frontend-focused developer who ❤️ modern web development, <br>
-    animation, and polished user experiences. working with <br>
+    polished user experiences, and animation. working with <br>
     astro, react, next.js, html, css and AI-assisted workflows.
   </samp>
 </p>
@@ -22,22 +23,27 @@
   </samp>
 </p>
 
-<h3><samp>dev stack</samp></h3>
+<h3><samp>~/stack</samp></h3>
 
-![Astro](https://img.shields.io/badge/Astro-403B35?style=flat&logo=astro&logoColor=E8E0D5)
-![HTML5](https://img.shields.io/badge/HTML5-403B35?style=flat&logo=html5&logoColor=E8E0D5)
-![CSS3](https://img.shields.io/badge/CSS3-403B35?style=flat&logo=css&logoColor=E8E0D5)
-![React](https://img.shields.io/badge/React-403B35?style=flat&logo=react&logoColor=E8E0D5)
-![Next.js](https://img.shields.io/badge/Next.js-403B35?style=flat&logo=nextdotjs&logoColor=E8E0D5)
-![Keystatic](https://img.shields.io/badge/Keystatic-403B35?style=flat&logo=keystatic&logoColor=E8E0D5) <br>
-![VS Code](https://img.shields.io/badge/VS_Code-403B35?style=flat&logo=visualstudiocode&logoColor=E8E0D5)
-![Claude Code](https://img.shields.io/badge/Claude_Code-403B35?style=flat&logo=claude&logoColor=E8E0D5)
-![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-403B35?style=flat)
+![HTML5](https://custom-icon-badges.demolab.com/badge/HTML5-403B35?style=flat&logo=html5&logoColor=E34F26)
+![CSS](https://custom-icon-badges.demolab.com/badge/CSS-403B35?style=flat&logo=css&logoColor=B4A0FF)
+![TypeScript](https://custom-icon-badges.demolab.com/badge/TypeScript-403B35?style=flat&logo=typescript&logoColor=60A5FA)
+![Astro](https://custom-icon-badges.demolab.com/badge/Astro-403B35?style=flat&logo=astro&logoColor=FF5D01)
+![React](https://custom-icon-badges.demolab.com/badge/React-403B35?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://custom-icon-badges.demolab.com/badge/Next.js-403B35?style=flat&logo=nextdotjs&logoColor=FFFFFF)<br>
+![Keystatic](https://custom-icon-badges.demolab.com/badge/Keystatic-403B35?style=flat)
+![CachyOS](https://custom-icon-badges.demolab.com/badge/CachyOS-403B35?style=flat&logo=cachyos&logoColor=B4E875)
+![Windows 11](https://custom-icon-badges.demolab.com/badge/Windows_11-403B35?style=flat&logo=windows11&logoColor=60A5FA)
+![VS Code](https://custom-icon-badges.demolab.com/badge/VS_Code-403B35?style=flat&logo=vsc&logoColor=60A5FA)
+![Ghostty](https://custom-icon-badges.demolab.com/badge/Ghostty-403B35?style=flat&logo=ghostty&logoColor=91A7FF)<br>
+![PowerShell](https://custom-icon-badges.demolab.com/badge/PowerShell-403B35?style=flat&logo=powershell-white&logoColor=5391FE)
+![Claude Code](https://custom-icon-badges.demolab.com/badge/Claude_Code-403B35?style=flat&logo=claude&logoColor=D97757)
+![OpenAI Codex](https://custom-icon-badges.demolab.com/badge/OpenAI_Codex-403B35?style=flat&logo=openai&logoColor=E8E0D5)
+![Cloudflare](https://custom-icon-badges.demolab.com/badge/Cloudflare-403B35?style=flat&logo=cloudflare&logoColor=FF5D01)<br>
+![PhotoCraft](https://custom-icon-badges.demolab.com/badge/PhotoCraft-403B35?style=flat)
+![VectorCraft](https://custom-icon-badges.demolab.com/badge/VectorCraft-403B35?style=flat)
+![Krita](https://custom-icon-badges.demolab.com/badge/Krita-403B35?style=flat&logo=krita&logoColor=FF6C8E)
+![Blender](https://custom-icon-badges.demolab.com/badge/Blender-403B35?style=flat&logo=blender&logoColor=F5792A)
+![Ableton Live](https://custom-icon-badges.demolab.com/badge/Ableton_Live-403B35?style=flat&logo=music&logoSource=feather&logoColor=E8E0D5)
 
-<h3><samp>creative stack</samp></h3>
 
-![PhotoCraft](https://img.shields.io/badge/PhotoCraft-403B35?style=flat)
-![VectorCraft](https://img.shields.io/badge/VectorCraft-403B35?style=flat) 
-![Krita](https://img.shields.io/badge/Krita-403B35?style=flat&logo=krita&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-403B35?style=flat&logo=blender&logoColor=white)
-![Ableton Live](https://img.shields.io/badge/Ableton%20Live-403B35?style=flat)
