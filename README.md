@@ -12,7 +12,7 @@
 
 <p>
   <samp>
-    currently studying frontend systems development at <a href="https://lexicongruppen.se/" target="_blank">Lexicon</a>.<br>
+    currently studying frontend engineering at <a href="https://lexicongruppen.se/" target="_blank">Lexicon</a>.<br>
   </samp>
 </p>
 
