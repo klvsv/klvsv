@@ -1,6 +1,5 @@
-<img src="https://github.com/klvsv/klvsv/blob/main/meme.gif" width="350" alt="">
 <p>
-  <samp><strong>i build web things.</strong></samp>
+  <samp>hello! <strong>i build web things.</strong></samp>
 </p>
 
 <p>
